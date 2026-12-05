@@ -9,7 +9,7 @@ places that means it sits on a narrow, crowded low band (B8 or B20) even
 when B3 or B7 nearby would be several times faster. The web UI lets you
 choose bands, but it can't tell you which ones are worth choosing.
 
-On my router it went from about 10 Mbit/s down to 54 Mbit/s by moving off
+On my router it went from about 10 Mbit/s DL to 54 Mbit/s by moving off
 B8 and onto B3+B7.
 
 ## Install
